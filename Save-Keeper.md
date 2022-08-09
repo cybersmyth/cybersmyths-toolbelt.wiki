@@ -38,8 +38,12 @@ Specifies an optional description to include in the keeper file
 
 Based on Joshua Wright's (@joswr1ght) article (https://www.sans.org/blog/powershell-version-keeper/), I have expanded his Save-Keeper function to include some features he asked for and some he didn't.
 
+The article was in turn inspired by the "keeper" function written by Mick Douglas as a bash script.
+
 # Links
 
 [Joshua Wright](https://www.sans.org/profiles/joshua-wright?msc=blog-author)
+
+[Mick Douglas](https://twitter.com/bettersafetynet)
 
 [https://www.sans.org/blog/powershell-version-keeper/](https://www.sans.org/blog/powershell-version-keeper/)
