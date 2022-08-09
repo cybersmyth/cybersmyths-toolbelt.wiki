@@ -1,6 +1,44 @@
-Based on Joshua Wright's (@joswr1ght) article (https://www.sans.org/blog/powershell-version-keeper/), I have expanded his Save-Keeper function 
+# Usage
 
-Links:
+PS1> (Some command you want to save)
+
+PS1> save-keeper [-Function [name]] [-Context [lines of context]] -[[no]ShowDateTime] -[KeeperFile [filename]] -[[no]Debug] -[[no]UserContext] [-Description [descriptive text]]
+
+# Options
+
+## -Function [name]
+
+Prompts save-keeper to write the command as a function with the given name
+
+## -Context [lines of context]
+
+Include the specified number of lines of context
+
+## -[no]ShowDateTime
+
+Include the date and time in the keeperfile
+
+## -KeeperFile [filename]
+
+The name of the file to write the "keeper" into (default is ~/keeper.txt)
+
+## -[no]Debug
+
+Include debugging output
+
+## -[no]UserContext
+
+Include user context information in the keeper file (username and machine name)
+
+## -Description [descriptive text]
+
+Specifies an optional description to include in the keeper file
+
+# History
+
+Based on Joshua Wright's (@joswr1ght) article (https://www.sans.org/blog/powershell-version-keeper/), I have expanded his Save-Keeper function to include some features he asked for and some he didn't.
+
+# Links
 
 [Joshua Wright](https://www.sans.org/profiles/joshua-wright?msc=blog-author)
 
