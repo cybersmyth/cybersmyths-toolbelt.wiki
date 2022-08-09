@@ -2,7 +2,7 @@
 
 PS1> (Some command you want to save)
 
-PS1> save-keeper [-Function [name]] [-Context [lines of context]] -[[no]ShowDateTime] -[KeeperFile [filename]] -[[no]Debug] -[[no]UserContext] [-Description [descriptive text]]
+PS1> save-keeper [-Function [name]] [-Context [lines of context]] [-[no]ShowDateTime] [-KeeperFile [filename]] [-[no]Debug] [-[no]UserContext] [-Description [descriptive text]]
 
 # Options
 
